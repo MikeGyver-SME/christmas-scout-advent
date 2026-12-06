@@ -1,0 +1,7 @@
+[package]
+name = "christmas-scout-advent"
+version = "1.0.0"
+edition = "2021"
+[dependencies]
+yew = { version = "0.21", features = ["csr"] }
+wasm-bindgen = "0.2"

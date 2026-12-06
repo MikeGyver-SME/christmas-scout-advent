@@ -1,0 +1,229 @@
+{
+  "missions": [
+    {
+      "day": 1,
+      "title": "Let There Be Light",
+      "reference": "Isaiah 9:2 (KJV)",
+      "verse": "The people that walked in darkness have seen a great light.",
+      "inspiration": "You do not have to be the biggest star to brighten someone’s world. A little kindness can chase away darkness.",
+      "challenge": "Be the reason someone smiles today.",
+      "symbol": "✦"
+    },
+    {
+      "day": 2,
+      "title": "The Promise of Hope",
+      "reference": "Jeremiah 29:11 (KJV)",
+      "verse": "For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.",
+      "inspiration": "Hope reminds us that today’s difficulties are not the end of the story.",
+      "challenge": "Write down three things you hope for.",
+      "symbol": "🕯"
+    },
+    {
+      "day": 3,
+      "title": "Small Acts, Big Love",
+      "reference": "1 John 4:19 (KJV)",
+      "verse": "We love him, because he first loved us.",
+      "inspiration": "Love grows when we share it, even through the smallest helpful deed.",
+      "challenge": "Do a secret act of kindness.",
+      "symbol": "♡"
+    },
+    {
+      "day": 4,
+      "title": "Faith Beyond What We See",
+      "reference": "Hebrews 11:1 (KJV)",
+      "verse": "Now faith is the substance of things hoped for, the evidence of things not seen.",
+      "inspiration": "You can take a small brave step even when you cannot see the whole road.",
+      "challenge": "Try something safe that you have been nervous to do, with help if needed.",
+      "symbol": "✧"
+    },
+    {
+      "day": 5,
+      "title": "The Miracle of Life",
+      "reference": "Psalm 139:14 (KJV)",
+      "verse": "I will praise thee; for I am fearfully and wonderfully made.",
+      "inspiration": "Every life is precious. Birthdays remind us to celebrate the people who make our lives brighter.",
+      "challenge": "Celebrate someone whose life makes yours brighter.",
+      "symbol": "🎂"
+    },
+    {
+      "day": 6,
+      "title": "The Generosity of Saint Nicholas",
+      "reference": "Acts 20:35 (KJV)",
+      "verse": "It is more blessed to give than to receive.",
+      "inspiration": "Saint Nicholas is remembered for generosity. Giving quietly can be a beautiful way to show love.",
+      "challenge": "Give something with a grown-up’s permission, expecting nothing back.",
+      "symbol": "🎁"
+    },
+    {
+      "day": 7,
+      "title": "The Gift of Forgiveness",
+      "reference": "Colossians 3:13 (KJV)",
+      "verse": "Even as Christ forgave you, so also do ye.",
+      "inspiration": "Forgiveness can help heal hurt feelings. It does not mean you have to accept unsafe behavior.",
+      "challenge": "Apologize for a mistake or make peace where it is safe.",
+      "symbol": "🕊"
+    },
+    {
+      "day": 8,
+      "title": "Mary’s Courageous Yes",
+      "reference": "Luke 1:38 (KJV)",
+      "verse": "Behold the handmaid of the Lord; be it unto me according to thy word.",
+      "inspiration": "Mary’s courage reminds us that faith and bravery can go together.",
+      "challenge": "Say yes to a helpful task today.",
+      "symbol": "🌷"
+    },
+    {
+      "day": 9,
+      "title": "Joseph: A Quiet Hero",
+      "reference": "Matthew 1:24 (KJV)",
+      "verse": "Then Joseph being raised from sleep did as the angel of the Lord had bidden him.",
+      "inspiration": "Joseph shows that heroes do not always need applause. Caring for others is heroic too.",
+      "challenge": "Thank someone who protects and cares for you.",
+      "symbol": "🛡"
+    },
+    {
+      "day": 10,
+      "title": "Angels Among Us",
+      "reference": "Hebrews 13:2 (KJV)",
+      "verse": "Be not forgetful to entertain strangers: for thereby some have entertained angels unawares.",
+      "inspiration": "A welcoming smile can help someone feel that they belong.",
+      "challenge": "Include someone who feels left out.",
+      "symbol": "👼"
+    },
+    {
+      "day": 11,
+      "title": "The Sound of Joy",
+      "reference": "Psalm 100:2 (KJV)",
+      "verse": "Serve the LORD with gladness: come before his presence with singing.",
+      "inspiration": "Music can carry joy from one heart to another.",
+      "challenge": "Sing or play a Christmas carol for someone.",
+      "symbol": "♫"
+    },
+    {
+      "day": 12,
+      "title": "The Wonder of Creation",
+      "reference": "Psalm 19:1 (KJV)",
+      "verse": "The heavens declare the glory of God; and the firmament sheweth his handywork.",
+      "inspiration": "From a tiny leaf to a distant star, creation invites us to wonder.",
+      "challenge": "Go outside with permission and discover something beautiful.",
+      "symbol": "🌿"
+    },
+    {
+      "day": 13,
+      "title": "Stars That Guide Us",
+      "reference": "Matthew 2:2 (KJV)",
+      "verse": "For we have seen his star in the east, and are come to worship him.",
+      "inspiration": "The wise men followed a sign with patience and purpose. Curiosity can lead to wonderful discoveries.",
+      "challenge": "Look at the night sky with a grown-up and learn about a star.",
+      "symbol": "★"
+    },
+    {
+      "day": 14,
+      "title": "The Road Less Traveled",
+      "reference": "Proverbs 3:5 (KJV)",
+      "verse": "Trust in the LORD with all thine heart; and lean not unto thine own understanding.",
+      "inspiration": "Learning means admitting we do not know everything yet.",
+      "challenge": "Learn something completely new.",
+      "symbol": "🧭"
+    },
+    {
+      "day": 15,
+      "title": "The Little Drummer’s Gift",
+      "reference": "1 Peter 4:10 (KJV)",
+      "verse": "As every man hath received the gift, even so minister the same one to another.",
+      "inspiration": "The familiar Christmas song reminds us that a heartfelt gift need not cost money.",
+      "challenge": "Share one of your special talents.",
+      "symbol": "🥁"
+    },
+    {
+      "day": 16,
+      "title": "Peace in a Noisy World",
+      "reference": "John 14:27 (KJV)",
+      "verse": "Peace I leave with you, my peace I give unto you.",
+      "inspiration": "Quiet moments can help us notice what matters most.",
+      "challenge": "Spend five quiet minutes praying or reflecting.",
+      "symbol": "🕊"
+    },
+    {
+      "day": 17,
+      "title": "The Shepherd’s Heart",
+      "reference": "Psalm 23:1 (KJV)",
+      "verse": "The LORD is my shepherd; I shall not want.",
+      "inspiration": "A good shepherd watches over those in their care. We can practice that same gentleness.",
+      "challenge": "Help care for a pet or someone who needs help.",
+      "symbol": "🐑"
+    },
+    {
+      "day": 18,
+      "title": "The Gift of Imagination",
+      "reference": "Exodus 35:31 (KJV)",
+      "verse": "And he hath filled him with the spirit of God, in wisdom, in understanding, and in knowledge, and in all manner of workmanship.",
+      "inspiration": "Creativity is a wonderful gift. Your ideas can bring beauty and joy to others.",
+      "challenge": "Invent, draw, compose or build something wonderful.",
+      "symbol": "🎨"
+    },
+    {
+      "day": 19,
+      "title": "Room in Our Hearts",
+      "reference": "Luke 2:7 (KJV)",
+      "verse": "And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger.",
+      "inspiration": "The Christmas story invites us to make room for love and welcome.",
+      "challenge": "Make someone feel welcome.",
+      "symbol": "🏠"
+    },
+    {
+      "day": 20,
+      "title": "The Gift of Gratitude",
+      "reference": "1 Thessalonians 5:18 (KJV)",
+      "verse": "In every thing give thanks.",
+      "inspiration": "Gratitude helps us notice the good things we might otherwise overlook.",
+      "challenge": "Name five blessings in your life.",
+      "symbol": "🙏"
+    },
+    {
+      "day": 21,
+      "title": "Light in the Longest Night",
+      "reference": "John 1:5 (KJV)",
+      "verse": "And the light shineth in darkness; and the darkness comprehended it not.",
+      "inspiration": "Even on dark days, a little encouragement can be a shining light.",
+      "challenge": "Bring encouragement to someone feeling sad.",
+      "symbol": "🕯"
+    },
+    {
+      "day": 22,
+      "title": "The Angels’ Announcement",
+      "reference": "Luke 2:10 (KJV)",
+      "verse": "Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.",
+      "inspiration": "Good news is even better when we share it.",
+      "challenge": "Share some good news with a friend.",
+      "symbol": "📯"
+    },
+    {
+      "day": 23,
+      "title": "The Greatest Gifts Aren’t Wrapped",
+      "reference": "1 Corinthians 13:13 (KJV)",
+      "verse": "And now abideth faith, hope, charity, these three; but the greatest of these is charity.",
+      "inspiration": "Your time, attention and love are gifts that no wrapping paper can hold.",
+      "challenge": "Give someone your undivided attention.",
+      "symbol": "♡"
+    },
+    {
+      "day": 24,
+      "title": "Silent Night, Holy Night",
+      "reference": "Luke 2:12 (KJV)",
+      "verse": "Ye shall find the babe wrapped in swaddling clothes, lying in a manger.",
+      "inspiration": "On Christmas Eve, remember the quiet wonder of the very first Christmas.",
+      "challenge": "Read the Christmas story together as a family.",
+      "symbol": "🌙"
+    },
+    {
+      "day": 25,
+      "title": "For Unto Us a Child Is Born",
+      "reference": "Luke 2:11 (KJV)",
+      "verse": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+      "inspiration": "Christmas celebrates the birth of Jesus. Carry its hope, peace, joy and love into every day of the coming year.",
+      "challenge": "Say a prayer of thanksgiving and choose one kindness to continue next year.",
+      "symbol": "✝"
+    }
+  ]
+}
